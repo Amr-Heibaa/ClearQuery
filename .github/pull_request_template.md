@@ -12,11 +12,19 @@
 
 ## Scope
 
-- [ ] This PR covers one topic and matches its branch name (`<type>/<short-description>`).
+- [ ] This PR covers one topic and matches its branch name (`<type>/cqp-<n>-<short-description>`), and targets `main`.
 - [ ] The official title, the Abstract, the v6 diagram and the marked blocks in `docs/` are unchanged, **or** this PR is an approved amendment with a change record and decision ID.
 - [ ] The V3.1 scope is not dropped, downgraded or expanded (`AGENTS.md` rule 4).
 - [ ] Nothing is described as implemented, collected, measured, submitted, registered or committee-approved unless that has been confirmed.
 - [ ] No implementation, data generation or infrastructure work unless that task was explicitly authorized.
+
+## Acceptance criteria
+
+<!-- One line per criterion from the Jira issue: met or not met, with the evidence. Write "none" if there is no Jira issue. -->
+
+## Technical decisions
+
+<!-- Decisions a reviewer would ask about, and why. For a decision listed in docs/DECISION_POLICY.md section 2, link the agreement. Write "none" if there are none. -->
 
 ## Changed files and deliverables
 
@@ -45,12 +53,6 @@
 - [ ] No voice recordings, consent forms, participant data or real personal or employee data.
 - [ ] No downloaded third-party datasets, archives or backups (`AGENTS.md` §4).
 
-## Owner merge authorization
-
-Merging needs GitHub's required approval **and** the project owner's (`Amr-Heibaa`) explicit authorization in a pull request comment. Link that comment here when it exists; nobody, human or AI, writes it on the owner's behalf.
-
-**Owner authorization:** <!-- link to the owner's comment, or "not yet given" -->
-
 ## AI assistance disclosure
 
 Select **exactly one** of these two options (a factual disclosure, not an attestation):
@@ -64,6 +66,7 @@ Select **exactly one** of these two options (a factual disclosure, not an attest
 
 To be ticked by the responsible human author, never by an AI agent:
 
+- [ ] I reviewed, staged, committed and pushed this change myself, with my own identity ([policy](https://github.com/Amr-Heibaa/ClearQuery/blob/main/docs/AI_EXECUTION_POLICY.md)).
 - [ ] I read and understood every AI-generated line and take responsibility for it.
 - [ ] No secrets, personal data or restricted datasets were shared with the AI tool.
 
@@ -74,4 +77,5 @@ For the human reviewer, not the author and not an AI agent. Ticking these boxes 
 - [ ] I read the whole diff, not only this description.
 - [ ] Facts match `PROJECT_STATUS.md` and `docs/SPECIFICATION.md`.
 - [ ] Scope, security and data checks above are correct.
+- [ ] Decisions that affect other tasks or the approved architecture have the agreement they need.
 - [ ] I am not the author of this PR.

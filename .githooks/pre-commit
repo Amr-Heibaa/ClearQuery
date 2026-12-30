@@ -1,0 +1,8 @@
+#!/bin/sh
+"$(dirname "$0")/ai-session-check" || exit 1
+branch=$(git symbolic-ref --quiet --short HEAD)
+# The first commit of a repository has no parent; every later one uses a task branch.
+if [ "$branch" = "main" ] && git rev-parse --quiet --verify HEAD >/dev/null; then
+  echo "Refused: you are on main. Create a task branch: git switch -c <type>/cqp-<n>-<description>" >&2
+  exit 1
+fi

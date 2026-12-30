@@ -1,0 +1,19 @@
+{
+  "description": "ClearQuery AI Execution-Only Policy: docs/AI_EXECUTION_POLICY.md",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$(git rev-parse --show-toplevel)/tools/ai_guard.py\"",
+            "commandWindows": "python tools/ai_guard.py",
+            "timeout": 20,
+            "statusMessage": "Checking the AI execution-only policy"
+          }
+        ]
+      }
+    ]
+  }
+}
