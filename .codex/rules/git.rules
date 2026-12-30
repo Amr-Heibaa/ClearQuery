@@ -1,0 +1,20 @@
+# ClearQuery AI Execution-Only Policy: docs/AI_EXECUTION_POLICY.md
+# Second net under .codex/hooks.json. Loaded only when the project is trusted.
+WHY = "Only a human changes Git or GitHub (docs/AI_EXECUTION_POLICY.md). Put the command in the handover report."
+
+prefix_rule(
+    pattern = ["git", ["add", "commit", "push", "pull", "switch", "checkout", "merge", "rebase", "reset", "restore",
+                       "stash", "cherry-pick", "revert", "apply", "am", "rm", "mv", "init", "clone"]],
+    decision = "forbidden",
+    justification = WHY,
+    match = ["git commit -m x", "git push origin main"],
+    not_match = ["git status", "git diff --staged"],
+)
+
+prefix_rule(
+    pattern = ["gh", "pr", ["create", "merge", "review", "edit", "close", "reopen", "ready", "comment"]],
+    decision = "forbidden",
+    justification = WHY,
+    match = ["gh pr merge 3"],
+    not_match = ["gh pr view 3"],
+)

@@ -1,0 +1,20 @@
+{
+  "context": {
+    "fileName": ["AGENTS.md", "GEMINI.md"]
+  },
+  "hooks": {
+    "BeforeTool": [
+      {
+        "matcher": "run_shell_command|write_file|replace|mcp_.*",
+        "hooks": [
+          {
+            "type": "command",
+            "name": "ai-execution-only-policy",
+            "command": "python tools/ai_guard.py",
+            "timeout": 20000
+          }
+        ]
+      }
+    ]
+  }
+}

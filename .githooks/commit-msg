@@ -1,0 +1,4 @@
+#!/bin/sh
+root=$(git rev-parse --show-toplevel)
+if python3 -c '' 2>/dev/null; then py=python3; else py=python; fi
+"$py" "$root/.github/scripts/check_repository.py" message "$1"

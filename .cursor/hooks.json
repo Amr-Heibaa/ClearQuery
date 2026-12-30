@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "python tools/ai_guard.py --reply-json",
+        "matcher": "Shell|Write|Delete|Task|MCP",
+        "timeout": 20,
+        "failClosed": true
+      }
+    ]
+  }
+}

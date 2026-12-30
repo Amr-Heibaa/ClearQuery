@@ -37,7 +37,7 @@ The live status is always [PROJECT_STATUS.md](../PROJECT_STATUS.md).
 | 4 | [SPECIFICATION.md](SPECIFICATION.md) §1, §3, §5, §8, §10, §15 | The canonical scope and design (read it completely before proposing design changes) | 45 min |
 | 5 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture and the read-only / Admin governance rules R1–R8 (D-45 verification plan: [SECURITY_AND_NFR_VERIFICATION.md](SECURITY_AND_NFR_VERIFICATION.md)) | 15 min |
 | 6 | The guide for your track: [proposal/README.md](proposal/README.md), [presentation/README.md](presentation/README.md) or [poc/POC_KICKOFF.md](poc/POC_KICKOFF.md) | How your deliverable is built | 15 min |
-| 7 | [CONTRIBUTING.md](../CONTRIBUTING.md) and [AGENTS.md](../AGENTS.md) | GitHub workflow and the rules every human and AI agent follows | 15 min |
+| 7 | [TEAM_ONBOARDING.md](TEAM_ONBOARDING.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [AGENTS.md](../AGENTS.md), [AI_EXECUTION_POLICY.md](AI_EXECUTION_POLICY.md) and [DECISION_POLICY.md](DECISION_POLICY.md) | Setting up your clone, the GitHub workflow, what AI tools may do, and which decisions you make alone | 25 min |
 
 ## 4. Where each member begins
 
@@ -60,7 +60,7 @@ Full task map: [SPRINT_0.md §4](SPRINT_0.md#4-task-map).
 5. **Verify it yourself** against the acceptance criteria in the issue.
 6. **Request independent review** from the reviewer named in the issue or QA sub-task. Nobody reviews their own work.
 7. **Record delivery evidence** as a Jira comment: link, version, date, and @mention the consumers.
-8. **Repository changes only:** follow the GitHub workflow in [CONTRIBUTING.md](../CONTRIBUTING.md) (branch → draft PR → human review → owner-authorized merge).
+8. **Repository changes only:** follow the GitHub workflow in [CONTRIBUTING.md](../CONTRIBUTING.md) (task branch from `main` → human commit and push → PR → independent review → merge).
 
 ### Example: a correct academic-task handoff
 
@@ -98,7 +98,7 @@ No issue and no document in this repository gives a ready-made AI prompt: what y
 - No invented papers, citations, numbers, benchmark results or test output. Open every source yourself.
 - P2 and P4 are defined in [SPECIFICATION.md §15.1](SPECIFICATION.md); do not redefine them.
 - Do not guess people's identities, GitHub handles or Jira accounts.
-- Work only on a feature branch; never push to `main`, merge or force-push.
+- AI tools never stage, commit, push, create branches or open, approve or merge pull requests; you do ([AI_EXECUTION_POLICY.md](AI_EXECUTION_POLICY.md)).
 - Never give an AI tool secrets, private links, personal data or restricted datasets.
 
 ## 8. Next milestone and immediate actions

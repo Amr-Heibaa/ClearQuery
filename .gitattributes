@@ -3,6 +3,9 @@
 # Windows checkouts (core.autocrlf would otherwise rewrite them).
 * text=auto eol=lf
 
+# Git runs these with sh, on every platform.
+.githooks/* text eol=lf
+
 # Binary assets: never normalize or diff as text.
 *.png binary
 *.jpg binary

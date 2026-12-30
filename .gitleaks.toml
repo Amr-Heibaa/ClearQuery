@@ -1,0 +1,13 @@
+# gitleaks configuration: all default rules, with one narrow exception.
+[extend]
+useDefault = true
+
+# The Sourcegraph rule also matches any bare 40-character hex string, so it
+# reports the git object IDs in the recorded patches and change records.
+# Real Sourcegraph tokens with the sgp_ prefix are still reported.
+[[allowlists]]
+description = "Git object IDs in recorded patches and change records"
+targetRules = ["sourcegraph-access-token"]
+condition = "AND"
+paths = ['''^docs/CHANGE_(PATCH|RECORD)_D-\d+\.(diff|md)$''']
+regexes = ['''^[0-9a-f]{40}$''']

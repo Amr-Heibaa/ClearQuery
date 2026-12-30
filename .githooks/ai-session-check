@@ -1,0 +1,12 @@
+#!/bin/sh
+# Shared by pre-commit and pre-push: refuse when the caller is an AI tool.
+# These variables are set by the tools in the shells they start.
+for name in CLAUDECODE CURSOR_AGENT GEMINI_CLI CODEX_CI; do
+  eval "value=\${$name:-}"
+  if [ -n "$value" ]; then
+    echo "Refused: $name is set, so this command comes from an AI tool session." >&2
+    echo "Only a human commits and pushes (docs/AI_EXECUTION_POLICY.md)." >&2
+    echo "Open a normal terminal that was not started by an AI tool and run it there." >&2
+    exit 1
+  fi
+done

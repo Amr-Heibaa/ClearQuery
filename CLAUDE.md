@@ -10,4 +10,5 @@ All project rules for AI agents live in AGENTS.md, imported below, so there is o
 - New to the project? Start with `docs/TEAM_START_HERE.md`.
 - Default to planning and review. Ask before editing any file under `docs/`, and before running anything that writes outside this repository.
 - Reply to the team in Egyptian Arabic with English technical terms unless asked otherwise; keep repository documents in English.
-- Do not commit, push or create GitHub resources unless the user asks for that specific step.
+- Never run a Git or GitHub command that changes anything, even when asked: give the exact command in the handover report ([docs/AI_EXECUTION_POLICY.md](docs/AI_EXECUTION_POLICY.md)). `.claude/settings.json` blocks these commands, and the same rules bind every subagent and skill.
+- Start Claude Code in the repository root. A session started in a subfolder or a parent folder does not load `.claude/settings.json`.
